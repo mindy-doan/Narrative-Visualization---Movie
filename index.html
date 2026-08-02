@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- makes the page display correctly on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Genre Revenue Story</title>
+
+    <!-- CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- D3 -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+    <main class="page-container">
+
+        <header>
+            <h1>Which Movie Genres Generate the Most Revenue?</h1>
+            <p id="scene-description"></p>
+        </header>
+
+        <div id="scene-indicator">
+            Scene 1 of 3
+        </div>
+
+        <div id="controls"></div>
+
+        <!-- D3 visualization -->
+        <svg id="chart" width="960" height="560">
+            <text x="480"
+                  y="280"
+                  text-anchor="middle"
+                  font-size="24"
+                  fill="#555">
+                Movie visualization is ready.
+            </text>
+        </svg>
+
+        <div class="navigation">
+            <button id="back-button" disabled>Back</button>
+            <button id="next-button">Next</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
